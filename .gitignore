@@ -1,0 +1,24 @@
+# Virtual environment
+nlp_env/
+
+# NLTK data
+nltk_data/
+
+# Large model files (exceeds GitHub 100MB limit)
+*.pkl
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Lottie assets (optional - remove this line if you want to include them)
+# lottie_assets/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
